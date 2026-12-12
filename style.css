@@ -31,3 +31,19 @@ p {
 .btn:hover {
   background-color: #1550b3;
 }
+
+.login-btn {
+  background-color: #ffffff;
+  color: #1f6feb;
+  border: 2px solid #1f6feb;
+  border-radius: 6px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+  margin-inline-start: 8px;
+}
+
+.login-btn:hover {
+  background-color: #e8f0fe;
+}
